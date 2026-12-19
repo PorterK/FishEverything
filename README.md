@@ -1,12 +1,12 @@
 # FishEverything
 
-A Paper plugin for **Minecraft 26.3** that lets players fish up *any item in the game*. Fish are still the most common catch. On top of that, any item can come up, sorted into rarity tiers, and the rarer the catch, the bigger the celebration.
+A Paper plugin for **Minecraft 26.4.1** that lets players fish up *any item in the game*. Fish are still the most common catch. On top of that, any item can come up, sorted into rarity tiers, and the rarer the catch, the bigger the celebration.
 
 ## Download
 
 **[⬇ FishEverything.jar (latest build)](https://github.com/PorterK/FishEverything/releases/download/latest/FishEverything.jar)**
 
-Drop it into your server's `plugins/` folder and restart. You need Paper 26.3 running on Java 25.
+Drop it into your server's `plugins/` folder and restart. You need Paper 26.4.1 running on Java 25.
 
 ## Rarity tiers
 

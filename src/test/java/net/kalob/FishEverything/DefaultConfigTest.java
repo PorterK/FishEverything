@@ -19,7 +19,7 @@ import java.util.function.Function;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-/** Validates the config.yml that ships in the JAR against the real 26.3 item list. */
+/** Validates the config.yml that ships in the JAR against the real 26.4.1 item list. */
 class DefaultConfigTest {
 
     private static YamlConfiguration config;
@@ -36,7 +36,7 @@ class DefaultConfigTest {
                 .filter(name -> !name.startsWith("LEGACY_"))
                 .map(name -> name.toLowerCase(Locale.ROOT))
                 .toList();
-        assertTrue(itemKeys.size() > 1000, "expected the full 26.3 material list");
+        assertTrue(itemKeys.size() > 1000, "expected the full 26.4.1 material list");
     }
 
     @Test
@@ -63,7 +63,7 @@ class DefaultConfigTest {
     void everyPatternMatchesARealItem() {
         LootRules rules = LootRules.fromConfig(config);
         assertEquals(List.of(), rules.unmatchedPatterns(itemKeys),
-                "these config patterns match no Minecraft 26.3 item (typo or renamed item?)");
+                "these config patterns match no Minecraft 26.4.1 item (typo or renamed item?)");
     }
 
     @Test

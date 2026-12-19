@@ -1,7 +1,7 @@
 name: FishEverything
 version: '${version}'
 main: net.kalob.FishEverything.FishEverythingPlugin
-api-version: '26.3'
+api-version: '26.4.1'
 description: Fish up any item in the game, with rarity tiers and fun catch animations.
 author: PorterK
 website: https://github.com/PorterK/FishEverything
